@@ -2,6 +2,6 @@
 
 Hola Mundo
 
-para mas informacion escribame aca:
+para mas informacion[Escribame aca](Contact):
 
 
